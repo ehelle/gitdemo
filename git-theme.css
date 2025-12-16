@@ -1,0 +1,96 @@
+/* @theme git-theme */
+
+/* Base */
+section {
+    font-family: "Inter", "Segoe UI", "Roboto", "Helvetica", sans-serif;
+    font-size: 28px;
+    line-height: 1.4;
+    color: #1f2937;            /* dark gray */
+    background-color: #ffffff; /* white */
+    padding: 70px;
+  }
+  
+  /* Headings */
+  h1 {
+    font-size: 52px;
+    margin-bottom: 0.4em;
+  }
+  
+  h2 {
+    font-size: 38px;
+    margin-bottom: 0.6em;
+  }
+  
+  h3 {
+    font-size: 32px;
+  }
+  
+  /* Lists */
+  ul, ol {
+    margin-top: 0.5em;
+  }
+  
+  li {
+    margin-bottom: 0.4em;
+  }
+  
+  /* Horizontal rule (--- inside slide) */
+  hr {
+    border: none;
+    border-top: 2px solid #e5e7eb;
+    margin: 1em 0;
+  }
+  
+  /* Code blocks (CLI commands) */
+  pre {
+    background: #111827; /* almost black */
+    color: #e5e7eb;
+    padding: 18px 22px;
+    border-radius: 8px;
+    font-size: 22px;
+  }
+  
+  /* Inline code */
+  code {
+    background: #f3f4f6;
+    color: #111827;
+    padding: 0.15em 0.35em;
+    border-radius: 4px;
+    font-size: 0.9em;
+  }
+  
+  /* Blockquotes */
+  blockquote {
+    border-left: 6px solid #2563eb; /* blue */
+    padding-left: 20px;
+    color: #1e3a8a;
+    font-style: italic;
+    margin-top: 1em;
+  }
+  
+  /* Tables */
+  table {
+    border-collapse: collapse;
+    width: 100%;
+    margin-top: 1em;
+  }
+  
+  th, td {
+    border: 1px solid #e5e7eb;
+    padding: 10px 14px;
+  }
+  
+  th {
+    background: #f9fafb;
+    font-weight: 600;
+  }
+  
+  /* Footer (page number) */
+  footer {
+    position: absolute;
+    bottom: 24px;
+    right: 40px;
+    font-size: 18px;
+    color: #6b7280;
+  }
+  
